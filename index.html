@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>防災知識漫畫創作工作坊</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/league.min.css" id="theme">
+    
+    <style>
+        /* 字體與基礎設定 */
+        .reveal h1, .reveal h2, .reveal h3 { text-transform: none; font-family: "Microsoft JhengHei", "Heiti TC", sans-serif; }
+        .reveal p, .reveal li, .reveal div { font-family: "Microsoft JhengHei", "Heiti TC", sans-serif; font-size: 1.1rem; }
+        .highlight { color: #f9c74f; font-weight: bold; }
+        
+        /* --- 圖片設定 --- */
+        .comic-box { 
+            border: 4px solid #333; 
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.3); 
+            background: white; 
+            padding: 5px; 
+            max-height: 55vh !important; 
+            width: auto; 
+            max-width: 90%; 
+            display: block !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        
+        /* 佈局容器 */
+        .flex-container { 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            gap: 20px; 
+        }
+        
+        .img-wrapper {
+            flex: 1;
+            display: flex;
+            justify-content: center; 
+            align-items: center;    
+        }
+
+        .step-card { background: rgba(255,255,255,0.1); padding: 15px; border-radius: 10px; margin: 5px; flex: 1; font-size: 0.9em; }
+        
+        /* 分鏡表樣式 */
+        .storyboard-paper {
+            background: white;
+            color: black;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-align: left;
+            font-size: 0.7em !important;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            max-width: 95%;
+            margin: 0 auto;
+        }
+        .storyboard-paper .line { border-bottom: 2px solid #333; display: inline-block; width: 120px; margin: 0 5px; }
+        .storyboard-paper .long-line { border-bottom: 2px solid #333; display: inline-block; width: 50%; margin: 0 5px; }
+        .storyboard-row { margin-bottom: 15px; line-height: 1.5; }
+        .storyboard-label { font-weight: bold; font-size: 1.1em; }
+    </style>
+</head>
+<body>
+
+<div class="reveal">
+    <div class="slides">
+
+        <section data-background-gradient="linear-gradient(to bottom right, #2c3e50, #4ca1af)">
+            <h1>防災知識漫畫創作工作坊</h1>
+            <h3>化身漫畫家，畫出你的求生故事！</h3>
+        </section>
+
+        <section>
+            <h2>今天我們要做什麼？</h2>
+            <ul>
+                <li class="fragment fade-up">不是只聽課，我們要當<strong>「漫畫家」</strong></li>
+                <li class="fragment fade-up">用 Canva 製作「四格漫畫」傳達訊息</li>
+                <li class="fragment fade-up">把嚴肅的防災知識變成有趣的故事</li>
+                <li class="fragment fade-up"><strong>目標：每組完成 1 篇防災漫畫！</strong></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>熱身遊戲：防災四選一</h2>
+            <p style="font-size: 1.5em; margin-top: 50px;">聽到題目，<br>憑直覺選一個角落站過去！</p>
+        </section>
+
+        <section data-background="#c0392b">
+            <h1>Q1 恐懼題 😱</h1>
+            <p>你最怕哪一種災難？</p>
+            <div style="font-size: 1.3em; margin-top: 50px;">
+                <p>A. 地震</p>
+                <p>B. 水災</p>
+                <p>C. 颱風</p>
+                <p>D. 火災</p>
+            </div>
+        </section>
+
+        <section data-background="#2980b9">
+            <h1>Q2 直覺題 ⚡</h1>
+            <p>地震來了，你的第一反應是？</p>
+            <div style="font-size: 1.3em; margin-top: 50px;">
+                <p>A. 躲桌下</p>
+                <p>B. 發 IG 限動</p>
+                <p>C. 尖叫跑走</p>
+                <p>D. 發呆不動</p>
+            </div>
+        </section>
+
+        <section data-background="#8e44ad">
+            <h1>Q3 超能力題 🦸</h1>
+            <p>如果可以，你想要哪種能力？</p>
+            <div style="font-size: 1.3em; margin-top: 50px;">
+                <p>A. 預知未來</p>
+                <p>B. 瞬間移動</p>
+                <p>C. 天氣之子</p>
+                <p>D. 絕對防禦</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>遊戲結束！原地分組</h2>
+            <p>不管你的角落有多少人...</p>
+            <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; margin-top: 30px;">
+                <h3 style="color: #f9c74f;">請抓住離你最近的 3 個人！</h3>
+                <p>手牽手圍成一個小圈圈，你們就是一組</p>
+                <p><small>(目標：3-4人一組)</small></p>
+            </div>
+            <p style="margin-top: 20px; color: #aaa;">選出：組長、副組長</p>
+        </section>
+
+        <section>
+            <h2>漫畫家的秘密武器：起承轉合</h2>
+            <div class="flex-container">
+                <div class="step-card fragment">
+                    <h3>1. 起</h3>
+                    <p>災難發生<br>製造緊張感</p>
+                </div>
+                <div class="step-card fragment">
+                    <h3>2. 承</h3>
+                    <p>危機時刻<br>錯誤反應</p>
+                </div>
+                <div class="step-card fragment" style="border: 2px solid #f9c74f;">
+                    <h3 style="color:#f9c74f">3. 轉</h3>
+                    <p><strong>正確行動</strong><br>關鍵知識點</p>
+                </div>
+                <div class="step-card fragment">
+                    <h3>4. 合</h3>
+                    <p>安全獲救<br>Happy Ending</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h3>範例：地震篇 (正確行動)</h3>
+            <img src="earthquake.jpg" class="comic-box" alt="地震漫畫範例" onerror="alert('找不到 earthquake.jpg')">
+            <div style="font-size: 0.8em; margin-top: 5px;">
+                <p>起：地震發生 ➜ 轉：<span class="highlight">躲在桌下(關鍵)</span> ➜ 合：撤離安全處</p>
+            </div>
+        </section>
+
+        <section>
+            <h3>範例：水災篇 (準備與撤離)</h3>
+            <img src="flood.jpg" class="comic-box" alt="水災漫畫範例" onerror="alert('找不到 flood.jpg')">
+            <div style="font-size: 0.8em; margin-top: 5px;">
+                <p>起：暴雨預警 ➜ 轉：<span class="highlight">準備物資、轉移高處</span> ➜ 合：安全避險</p>
+            </div>
+        </section>
+
+        <section>
+            <h3>靈感庫：颱風準備篇</h3>
+            <div class="flex-container">
+                <div class="img-wrapper">
+                    <img src="typhoon.jpg" class="comic-box" alt="颱風漫畫範例" onerror="alert('找不到 typhoon.jpg')">
+                </div>
+                <div style="flex: 1; text-align: left; padding-left: 20px; font-size: 0.9em;">
+                    <p>細節參考：</p>
+                    <ul>
+                        <li>加固門窗 (膠帶)</li>
+                        <li>清理排水孔</li>
+                        <li>準備食物和水</li>
+                        <li>向當局報告損失</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>工具：Canva 操作三步驟</h2>
+            <ol>
+                <li class="fragment"><strong>搜尋模板：</strong>輸入 "Comic Strip" 或 "四格漫畫"。</li>
+                <li class="fragment"><strong>替換圖片：</strong>搜尋災難英文關鍵字 (Earthquake, Flood, Fire)。</li>
+                <li class="fragment"><strong>修改台詞：</strong>點擊對話框，輸入你的劇情。</li>
+            </ol>
+            <p class="fragment" style="margin-top: 30px; font-size: 0.8em; color: #aaa;">備案：如果網路跑不動，我們就用紙筆手繪！</p>
+        </section>
+
+        <section>
+            <section data-background="#2c3e50">
+                <h2>任務一：小組劇本討論 (15分鐘)</h2>
+                <ul>
+                    <li><strong>抽籤：</strong>決定你們的災難主題</li>
+                    <li><strong>分工：</strong>組長寫字、副組長想梗、組員想畫面</li>
+                    <li><strong>產出：</strong>完成一張「分鏡草稿」(往下看格式)</li>
+                </ul>
+            </section>
+
+            <section data-background="#e0e0e0">
+                <h3 style="color: #333;">分鏡表格式</h3>
+                <div class="storyboard-paper">
+                    <div class="storyboard-row">
+                        組名：<span class="line"></span> 主題：<span class="line"></span>
+                    </div>
+                    
+                    <div class="storyboard-row">
+                        <span class="storyboard-label">格 1 (災難來了)：</span> (畫什麼?) <span class="long-line"></span><br>
+                        (台詞?) <span class="long-line"></span>
+                    </div>
+
+                    <div class="storyboard-row">
+                        <span class="storyboard-label">格 2 (遇到危險/錯誤反應)：</span> (畫什麼?) <span class="long-line"></span><br>
+                        (台詞?) <span class="long-line"></span>
+                    </div>
+
+                    <div class="storyboard-row">
+                        <span class="storyboard-label" style="color:red">格 3 (正確行動 - 知識點)：</span> (畫什麼?) <span class="long-line"></span><br>
+                        (台詞?) <span class="long-line"></span>
+                    </div>
+
+                    <div class="storyboard-row">
+                        <span class="storyboard-label">格 4 (安全結果)：</span> (畫什麼?) <span class="long-line"></span><br>
+                        (台詞?) <span class="long-line"></span>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section data-background="#e67e22">
+            <h2>任務二：Canva 設計製作 (25分鐘)</h2>
+            <h3>把劇本變成電子漫畫！</h3>
+            <ul>
+                <li>登入 Canva ➜ 搜尋 Comic Strip ➜ 製作</li>
+                <li>可以加入特效字 (BOOM! CRASH!)</li>
+                <li>完成後下載圖片傳給老師</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>漫畫發布會</h2>
+            <p>每組 2 分鐘，上台把故事「演」出來！</p>
+            <ul>
+                <li>一人指著漫畫唸旁白</li>
+                <li>一人負責配音效</li>
+                <li><span class="highlight">講到第三格時，全組一起做動作！</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>結語與頒獎</h2>
+            <div class="flex-container">
+                <div class="step-card">🏆 最佳劇本獎</div>
+                <div class="step-card">🎨 最佳畫風獎</div>
+                <div class="step-card">🎓 防災專家獎</div>
+            </div>
+            <p style="margin-top: 40px;">防災知識變成漫畫，看一次就記住了！</p>
+            <h3>下課！</h3>
+        </section>
+
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+<script>
+    Reveal.initialize({
+        controls: true,
+        progress: true,
+        center: true,
+        hash: true,
+        transition: 'slide'
+    });
+</script>
+
+</body>
+</html>
